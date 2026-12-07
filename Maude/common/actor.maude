@@ -59,6 +59,9 @@ fmod ACTOR-MODEL is
     = CONTENT:Content
   .
 
+**** clt 26dec6  
+  op getSize : Content -> Nat .
+  
   op addFlowInfo    : Msg AttributeSet                      -> Msg .
   eq addFlowInfo((to DEST:Address from SRC:Address : CONTENT:Content),
                  attrs:AttributeSet)
